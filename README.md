@@ -16,19 +16,6 @@
 
 ---
 
-### `~/sobre-mi`
-
-```bash
-$ whoami
-vadim  # estudiante de desarrollo web · gamer · ricer de Linux
-
-$ cat intereses.txt
-→ Desarrollo web y backend con Go
-→ Bots de Discord
-→ Personalizar mi escritorio hasta que quede perfecto
-→ Resolver problemas de LeetCode
-```
-
 ### `~/stack`
 
 <p align="left">
@@ -43,8 +30,6 @@ $ cat intereses.txt
 | --- | --- | --- |
 | [**goDiscord**](https://github.com/v4dimsp/goDiscord) | Librería en Go para crear bots de Discord *(en desarrollo)* | ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white) |
 | [**dotfiles**](https://github.com/v4dimsp/dotfiles) | Mi configuración de Arch Linux + Hyprland | ![Lua](https://img.shields.io/badge/-Lua-2C2D72?style=flat-square&logo=lua&logoColor=white) |
-| [**qtile.basic.dotfiles**](https://github.com/v4dimsp/qtile.basic.dotfiles) | Configuración básica para el gestor de ventanas Qtile | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) |
-| [**leetcode.problems.js**](https://github.com/v4dimsp/leetcode.problems.js) | Mis soluciones de LeetCode | ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
 
 ### `~/stats`
 
